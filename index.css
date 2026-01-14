@@ -1,0 +1,40 @@
+body {
+  font-family: serif;
+  margin: 40px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.party-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.party-list li {
+  border: 1px solid #f04848;
+  padding: 10px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.party-list li:hover {
+  background-color: #deea30;
+}
+
+.party-list li.selected {
+  font-style: italic;
+  font-weight: bold;
+}
+
+.party-details {
+  line-height: 1.6;
+}
